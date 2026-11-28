@@ -1,6 +1,7 @@
 # K-Nearest Neighbours from scratch
 
 Kaggle competition: **KNN Classification Challenge 2026** (March 2026).
+
 Team of 2: **Cyprien Siauve** and **Mathias Silvert–Lis**.
 
 My role: I wrote most of the code.
@@ -55,6 +56,7 @@ Settings 1 and 2 differ only by p. With k = 1, p has no effect.
 
 Final Kaggle accuracy (private leaderboard): **0.99361** (public leaderboard: 0.99024).
 Ranking: **50th out of 730 participants** (top 7%).
+
 Kaggle competition: <https://www.kaggle.com/competitions/knn-classification-challenge-2026>
 
 ## Repository
